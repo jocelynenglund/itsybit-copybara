@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CopyBara · download</title>
+<meta name="description" content="A capybara in the corner of your screen that keeps what you want to paste later. For Linux. Nothing leaves your computer.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#17616b;color:#fffdf6;font:17px/1.55 "Noto Sans",Ubuntu,"Avenir Next","Segoe UI",sans-serif}
+a{color:#ffd95c}
+img{display:block;height:auto}
+h1{font-size:clamp(46px,8vw,80px);line-height:1;margin:0 0 16px;letter-spacing:-.03em}
+h2{font-size:25px;line-height:1.2;margin:0 0 10px}
+p{margin:0 0 14px;max-width:60ch}
+ul,ol{margin:0;padding-left:1.2em}li{margin-bottom:8px}
+.in{max-width:980px;margin:auto}
+.hero{background:#d3e9df;color:#17302f;padding:clamp(32px,6vw,64px) 20px 0;border-bottom:6px solid #17302f}
+.hero .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:40px;align-items:end}
+.words{align-self:center;padding-bottom:40px}
+.hero img{width:min(100%,340px);justify-self:center}
+.lede{font-size:21px;line-height:1.45}
+.get{display:inline-block;margin:12px 8px 6px 0;padding:13px 24px;border-radius:12px;background:#17302f;color:#fffdf6;text-decoration:none;font-weight:700}
+.get:hover{background:#17616b}
+.get small{display:block;font-weight:400;font-size:14px}
+.hero a:not(.get){color:#17616b}
+:focus-visible{outline:3px solid #f6c62f;outline-offset:3px}
+main{padding:clamp(36px,5vw,60px) 20px 64px}
+main .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:40px 56px}
+code{font:14px/1.6 ui-monospace,monospace;overflow-wrap:anywhere;background:#0f4a52;border-radius:5px;padding:2px 6px}
+.sums{grid-column:1/-1;font-size:14px;color:#d3e9df;max-width:none}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+  <div class="words">
+    <h1>CopyBara</h1>
+    <p class="lede">A capybara in the corner of your screen that keeps what you want to paste later. Texts and pictures wait on its pile until you need them.</p>
+    <a class="get" href="copybara_@VERSION@_amd64.deb">Download for Linux<small>Ubuntu, Debian or Mint, 64-bit Intel or AMD, @DEBSIZE@ MB</small></a>
+    <p>Another Linux? Take <a href="copybara-linux-x64.tar.gz?v=@VERSION@">the archive</a> (@TARSIZE@ MB).</p>
+    <p>Version @VERSION@, early access. Free, no account.</p>
+  </div>
+  <img src="pile.png?v=@VERSION@" width="720" height="@PILEHEIGHT@" alt="A brown capybara with a small pile of notes under it: a party invitation and a picture. A speech bubble shows all of the invitation's text.">
+</div></header>
+<main><div class="in">
+  <section>
+    <h2>How it works</h2>
+    <ul>
+      <li>It rests as an outline at the bottom of your screen. Point at it and its pile comes up.</li>
+      <li>Copy something, then press <b>Keep what I copied</b>.</li>
+      <li>Click a note and it's copied again, ready to paste.</li>
+      <li>Drag it along the bottom edge to where it's not in the way.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>For things you'll need on Thursday</h2>
+    <ul>
+      <li>Give a note a name, a description, tags, or a date to use it by.</li>
+      <li>Search all of that in the box beside the capybara.</li>
+      <li>The eye reads a long text out in a speech bubble.</li>
+      <li>A picture can also give you the location of its file.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>It doesn't snoop</h2>
+    <p>CopyBara never watches your clipboard. It only keeps what you give it, in a folder on your computer, and it never goes online. Throw a note away and it's deleted for good once you quit CopyBara, or sooner.</p>
+    <p>The files aren't encrypted, so it's not the place for passwords.</p>
+  </section>
+  <section>
+    <h2>Installing on Linux</h2>
+    <p>Double-click the download, press Install, and open CopyBara from your app menu. It was made and tried on Ubuntu 24.04 with GNOME.</p>
+    <p>From the archive: <code>tar xf copybara-linux-x64.tar.gz</code>, then <code>./copybara/install.sh</code>. No sudo needed, and <code>install.sh --remove</code> takes it away again.</p>
+    <p>It doesn't update itself. Come back here for new versions.</p>
+  </section>
+  <section>
+    <h2>Let your scripts add notes</h2>
+    <p>Other programs on your computer can put something on the pile, but they can't use this to read it:</p>
+    <p><code>copybara send post.txt --from "My script" --name "Friday's post"</code></p>
+  </section>
+  <section>
+    <h2>Windows and Mac</h2>
+    <p>Both are on their way, once somebody has tried them.</p>
+    <p>The code is <a href="https://github.com/jocelynenglund/itsybit-copybara">open source</a>.</p>
+    <p>CopyBara is one of the boxes on <a href="https://apps.itsybit.se/">the itsyBIT software shelf</a>.</p>
+  </section>
+  <p class="sums">SHA-256, to check your download:<br>copybara_@VERSION@_amd64.deb <code>@DEBSUM@</code><br>copybara-linux-x64.tar.gz <code>@TARSUM@</code></p>
+</div></main>
+</body>
+</html>
