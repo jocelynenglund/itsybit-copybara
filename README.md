@@ -1,6 +1,6 @@
 # CopyBara
 
-A capybara in the corner of your screen that keeps what you want to paste later. *Bara* is Swedish for "just". So: just copy.
+A capybara in the corner of your screen that keeps what you want to paste later. *Bara* is Swedish for "just".
 
 <img src="docs/copybara.png" width="360" alt="A brown capybara with a small pile of notes under it. A speech bubble shows all of one note's text.">
 
