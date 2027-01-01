@@ -26,16 +26,10 @@ static class Program
     [STAThread]
     static int Main(string[] args)
     {
-        var name = "itsybit-copybara" + Folder(args).Replace('/', '-').Replace('\\', '-').Replace(':', '-');
-        if (args is ["send", ..])
-        {
-            var open = Mutex.TryOpenExisting(name, out var running);
-            running?.Dispose();
-            return Send.Run(args, Folder(args), open);
-        }
+        if (args is ["send", ..]) return Send.Run(args, Folder(args), OneWindow.IsOpen(Folder(args)));
         // One pile, one window: two would each miss what the other did.
-        using var one = new Mutex(true, name, out var first);
-        if (first) AppBuilder.Configure<App>().UsePlatformDetect().StartWithClassicDesktopLifetime(args);
+        using var one = OneWindow.Open(Folder(args));
+        if (one is not null) AppBuilder.Configure<App>().UsePlatformDetect().StartWithClassicDesktopLifetime(args);
         return 0;
     }
 }
